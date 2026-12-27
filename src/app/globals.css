@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #080d12; color: #e8f0eb; }
+body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #c8f36a; color: #174b35; }
+.food-cover { background-size: cover; background-position: center; }
+
+/* Twiggy's visual direction: a deep, cinematic food canvas with vivid herb green. */
+.tg-app { min-height: 100vh; color: #e9f2ed; background: radial-gradient(ellipse at 48% -12%, #17332e 0, #0b141a 39rem, #080d12 75%); }
+.tg-app > header { background: rgba(8, 14, 18, .88) !important; border-color: #1b292f !important; box-shadow: 0 8px 30px rgba(0,0,0,.18); }
+.tg-app > header [class*="bg-white"] { background: #111b21 !important; border-color: #26343b !important; }
+.tg-app .text-forest { color: #53d68e !important; }
+.tg-app .text-leaf { color: #58d994 !important; }
+.tg-app .text-ink { color: #f0f5f1 !important; }
+.tg-app .text-muted { color: #93a29e !important; }
+.tg-app .bg-ivory { background: transparent !important; }
+.tg-app .bg-white,
+.tg-app [class*="bg-[#fc"], .tg-app [class*="bg-[#fd"], .tg-app [class*="bg-[#f1"],
+.tg-app [class*="bg-[#f2"], .tg-app [class*="bg-[#f3"], .tg-app [class*="bg-[#f4"],
+.tg-app [class*="bg-[#f6"], .tg-app [class*="bg-[#e8"], .tg-app [class*="bg-[#e7"] {
+  background-color: #111b21 !important;
+}
+.tg-app [class*="bg-[#edf3"], .tg-app [class*="bg-[#eaf0"], .tg-app [class*="bg-[#e7ed"],
+.tg-app [class*="bg-[#f1f3"] { background-color: #142a25 !important; }
+.tg-app [class*="border-[#e"], .tg-app [class*="border-[#f"], .tg-app [class*="border-[#ec"],
+.tg-app [class*="border-[#eb"] { border-color: #233139 !important; }
+.tg-app section { background: linear-gradient(150deg, rgba(17,27,33,.98), rgba(12,20,26,.98)) !important; border-color: #233139 !important; box-shadow: 0 24px 80px rgba(0,0,0,.28); }
+.tg-app aside { color: #dbe6df; }
+.tg-app aside .bg-forest, .tg-app button.bg-forest { background: linear-gradient(135deg, #17794c, #0d513a) !important; color: #f4fff7 !important; border: 1px solid rgba(111,231,161,.18); }
+.tg-app .bg-lime { background: #c8f36a !important; color: #102118 !important; }
+.tg-app [class*="text-[#454"], .tg-app [class*="text-[#5f"], .tg-app [class*="text-[#667"],
+.tg-app [class*="text-[#687"], .tg-app [class*="text-[#6f"], .tg-app [class*="text-[#828"],
+.tg-app [class*="text-[#8d"], .tg-app [class*="text-[#929"], .tg-app [class*="text-[#969"],
+.tg-app [class*="text-[#999"], .tg-app [class*="text-[#9a"] { color: #9aaba6 !important; }
+.tg-app input, .tg-app select { color: #edf5f0; }
+.tg-app input::placeholder { color: #82928d !important; }
+.tg-app .food-cover { background-position: center 48%; }
+.tg-app .food-cover::after { content: ""; display: block; height: 100%; background: linear-gradient(0deg, rgba(6,12,15,.25), transparent 60%); }
+.tg-app .food-cover { position: relative; display: grid; place-items: center; isolation: isolate; background-color: #18312e; }
+.tg-app .food-art { position: relative; z-index: 1; display: grid; width: 102px; height: 102px; place-items: center; border: 1px solid rgba(191,243,106,.3); border-radius: 999px; background: radial-gradient(circle at 35% 28%, #374b3d, #10191d 70%); box-shadow: 0 14px 34px rgba(0,0,0,.5), 0 0 42px rgba(70,180,109,.12); font-size: 58px; line-height: 1; }
+.tg-app button { transition: color .18s ease, background-color .18s ease, border-color .18s ease, transform .18s ease, box-shadow .18s ease; }
+.tg-app button:hover { border-color: rgba(91,219,143,.38); }
+.tg-app nav.fixed { background: rgba(9,16,21,.96) !important; border-color: #223039 !important; backdrop-filter: blur(18px); }
+@media (max-width: 1023px) {
+  .tg-app > div { padding-bottom: 5.5rem; }
+  .tg-app section { border-radius: 22px; }
+}
